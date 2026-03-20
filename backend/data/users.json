@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": "user-88713009",
+      "username": "testuser",
+      "email": "test@example.com",
+      "password_hash": "$2b$12$43dSoydDSNgDPsilF0fTHebh4cVqTJQkA1BDWJY.bd.E8Ok5VAH92",
+      "full_name": "Test User",
+      "created_at": "2026-03-19T00:39:47.297838"
+    },
+    {
+      "id": "user-73676863",
+      "username": "demouser2",
+      "email": "demo2@company.com",
+      "password_hash": "$2b$12$suveWvxjOpEwUORhHpwQjOTPw6bdToSubENh9hcrUT0IXpXiZZrNO",
+      "full_name": "Demo User",
+      "created_at": "2026-03-19T00:46:10.912409"
+    },
+    {
+      "id": "user-08961076",
+      "username": "test",
+      "email": "test@gmail.com",
+      "password_hash": "$2b$12$ctwOt4LoIRcrj4MwE0O4suXVyUhCv64TccX0fi.tQDlSe4.ylfq0K",
+      "full_name": "test",
+      "created_at": "2026-03-19T01:03:43.577493"
+    },
+    {
+      "id": "user-e571cb4a",
+      "username": "demo",
+      "email": "demo@example.com",
+      "password_hash": "$2b$12$2DXJ7ulaI6tbv0cRmItY6OiCSbPaWycIN42v3p7KGd8OEA2CFH2ge",
+      "full_name": "Demo User",
+      "created_at": "2026-03-19T02:15:15.925596"
+    },
+    {
+      "id": "user-7dedae5f",
+      "username": "yup",
+      "email": "yup@gmail.com",
+      "password_hash": "$2b$12$PyXx9WHeusA2peqAnMj/0e5tdqGuRrplGd/5PF03i2W5rxWdTBghi",
+      "full_name": "yup",
+      "created_at": "2026-03-19T23:50:35.038690"
+    },
+    {
+      "id": "user-0822d37f",
+      "username": "pkj",
+      "email": "jkp@gmail.com",
+      "password_hash": "$2b$12$XP6kkTKSClWXv9LtkhGYbuWoBMDr0EIFMxFsSqYs06ocwJE2Pi2NO",
+      "full_name": "Prateek",
+      "created_at": "2026-03-20T11:21:07.300440"
+    }
+  ]
+}

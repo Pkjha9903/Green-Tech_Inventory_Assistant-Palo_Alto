@@ -1,0 +1,3156 @@
+{
+  "items": [
+    {
+      "id": "item-002",
+      "name": "Green Tea",
+      "shelf_id": "A1",
+      "quantity": 15,
+      "expiry_date": "2026-08-20",
+      "category": "Tea",
+      "created_at": "2026-03-01T10:00:00",
+      "updated_at": "2026-03-18T10:00:00"
+    },
+    {
+      "id": "item-003",
+      "name": "Sugar",
+      "shelf_id": "A2",
+      "quantity": 3,
+      "expiry_date": "2026-12-01",
+      "category": "Sugar",
+      "created_at": "2026-03-02T10:00:00",
+      "updated_at": "2026-03-19T16:52:02.999161"
+    },
+    {
+      "id": "item-004",
+      "name": "Milk Powder",
+      "shelf_id": "A2",
+      "quantity": 8,
+      "expiry_date": "2026-04-10",
+      "category": "Dairy",
+      "created_at": "2026-03-03T10:00:00",
+      "updated_at": "2026-03-18T10:00:00"
+    },
+    {
+      "id": "item-008",
+      "name": "Vanilla Extract",
+      "shelf_id": "A2",
+      "quantity": 2,
+      "expiry_date": "2026-03-25",
+      "category": "Spices",
+      "created_at": "2026-03-07T10:00:00",
+      "updated_at": "2026-03-18T10:00:00"
+    },
+    {
+      "id": "item-010",
+      "name": "Honey",
+      "shelf_id": "A2",
+      "quantity": 6,
+      "expiry_date": "2027-01-01",
+      "category": "Honey",
+      "created_at": "2026-03-10T10:00:00",
+      "updated_at": "2026-03-18T10:00:00"
+    },
+    {
+      "id": "item-012",
+      "name": "Oat Milk",
+      "shelf_id": "C1",
+      "quantity": 10,
+      "expiry_date": "2026-03-30",
+      "category": "Dairy",
+      "created_at": "2026-03-15T10:00:00",
+      "updated_at": "2026-03-18T10:00:00"
+    },
+    {
+      "id": "item-b73b1fdc",
+      "name": "Granulated Sugar",
+      "shelf_id": "A2",
+      "quantity": 2,
+      "expiry_date": null,
+      "category": "Sugar",
+      "created_at": "2026-03-19T16:59:11.485640",
+      "updated_at": "2026-03-19T17:04:24.533228"
+    },
+    {
+      "id": "item-9b122317",
+      "name": "Domino Brown Sugar",
+      "shelf_id": "A2",
+      "quantity": 3,
+      "expiry_date": null,
+      "category": "Sugar",
+      "created_at": "2026-03-19T17:02:32.429471",
+      "updated_at": "2026-03-19T17:02:32.429471"
+    },
+    {
+      "id": "item-142bd37a",
+      "name": "Powdered Sugar",
+      "shelf_id": "A2",
+      "quantity": 3,
+      "expiry_date": null,
+      "category": "Sugar",
+      "created_at": "2026-03-19T17:02:32.457003",
+      "updated_at": "2026-03-19T17:02:32.457003"
+    },
+    {
+      "id": "item-c9f76a99",
+      "name": "Java Bean Co. - Single Origin",
+      "shelf_id": "A1",
+      "quantity": 2,
+      "expiry_date": null,
+      "category": "Coffee Beans",
+      "created_at": "2026-03-19T23:55:03.383278",
+      "updated_at": "2026-03-20T11:49:02.174228"
+    },
+    {
+      "id": "item-f52dc81f",
+      "name": "Java Bean Co. - Ground Coffee",
+      "shelf_id": "A1",
+      "quantity": 12,
+      "expiry_date": null,
+      "category": "Coffee Beans",
+      "created_at": "2026-03-19T23:55:03.394851",
+      "updated_at": "2026-03-20T11:48:10.881250"
+    },
+    {
+      "id": "item-b61d2218",
+      "name": "Carnation Milk Product",
+      "shelf_id": "A2",
+      "quantity": 1,
+      "expiry_date": null,
+      "category": "Dairy",
+      "created_at": "2026-03-19T23:55:03.424176",
+      "updated_at": "2026-03-20T11:49:02.234906"
+    },
+    {
+      "id": "item-15d2373c",
+      "name": "Oatly! The Original Oat-Milk",
+      "shelf_id": "A2",
+      "quantity": 10,
+      "expiry_date": null,
+      "category": "Oat Milk",
+      "created_at": "2026-03-19T23:55:03.441046",
+      "updated_at": "2026-03-20T11:48:10.936546"
+    },
+    {
+      "id": "item-48890f6e",
+      "name": "Oatly! Barista Edition Oat-Milk",
+      "shelf_id": "A2",
+      "quantity": 1,
+      "expiry_date": null,
+      "category": "Oat Milk",
+      "created_at": "2026-03-19T23:55:03.453760",
+      "updated_at": "2026-03-20T11:49:02.258046"
+    },
+    {
+      "id": "item-d9bbbb86",
+      "name": "Golden Bee Honey",
+      "shelf_id": "A2",
+      "quantity": 2,
+      "expiry_date": null,
+      "category": "Honey",
+      "created_at": "2026-03-19T23:55:03.462059",
+      "updated_at": "2026-03-20T11:49:02.285338"
+    },
+    {
+      "id": "item-853a46a0",
+      "name": "Gold Cinnamon Powder",
+      "shelf_id": "A2",
+      "quantity": 10,
+      "expiry_date": null,
+      "category": "Cinnamon Powder",
+      "created_at": "2026-03-19T23:55:03.471182",
+      "updated_at": "2026-03-20T11:48:11.017668"
+    },
+    {
+      "id": "item-b473a5dd",
+      "name": "Mccormick Pure Vanilla Extract",
+      "shelf_id": "A2",
+      "quantity": 3,
+      "expiry_date": null,
+      "category": "Vanilla Extract",
+      "created_at": "2026-03-19T23:55:03.485683",
+      "updated_at": "2026-03-20T11:49:02.371118"
+    },
+    {
+      "id": "item-0dd3725e",
+      "name": "Domino Brown Sugar",
+      "shelf_id": "A3",
+      "quantity": 2,
+      "expiry_date": null,
+      "category": "Sugar",
+      "created_at": "2026-03-19T23:55:03.500076",
+      "updated_at": "2026-03-20T11:49:02.399204"
+    },
+    {
+      "id": "item-446ceced",
+      "name": "English Breakfast Tea",
+      "shelf_id": "A3",
+      "quantity": 4,
+      "expiry_date": null,
+      "category": "Tea",
+      "created_at": "2026-03-19T23:55:03.556793",
+      "updated_at": "2026-03-20T11:49:02.468178"
+    },
+    {
+      "id": "item-74c30a2e",
+      "name": "Chef'S Best Choice Granulated Sugar",
+      "shelf_id": "A3",
+      "quantity": 4,
+      "expiry_date": null,
+      "category": "Granulated Sugar",
+      "created_at": "2026-03-20T01:29:21.349662",
+      "updated_at": "2026-03-20T11:49:02.415252"
+    },
+    {
+      "id": "item-85aaf8f0",
+      "name": "Tate Lyle Powdered Sugar",
+      "shelf_id": "A3",
+      "quantity": 2,
+      "expiry_date": null,
+      "category": "Powdered Sugar",
+      "created_at": "2026-03-20T01:29:21.576366",
+      "updated_at": "2026-03-20T11:49:02.434478"
+    },
+    {
+      "id": "item-03139b7f",
+      "name": "Java Bean Co. - Gourmet Kettle",
+      "shelf_id": "A1",
+      "quantity": 1,
+      "expiry_date": null,
+      "category": "Coffee Beans",
+      "created_at": "2026-03-20T01:30:57.821425",
+      "updated_at": "2026-03-20T11:49:02.192324"
+    },
+    {
+      "id": "item-0c1af4aa",
+      "name": "Bada Cinnamon Powder",
+      "shelf_id": "A2",
+      "quantity": 2,
+      "expiry_date": null,
+      "category": "Cinnamon Powder",
+      "created_at": "2026-03-20T01:30:57.942558",
+      "updated_at": "2026-03-20T11:49:02.331864"
+    },
+    {
+      "id": "item-c25732fc",
+      "name": "Nestle Milk Powder",
+      "shelf_id": "A2",
+      "quantity": 1,
+      "expiry_date": null,
+      "category": "Milk Powder",
+      "created_at": "2026-03-20T11:32:50.805957",
+      "updated_at": "2026-03-20T11:49:02.212124"
+    },
+    {
+      "id": "item-35b1f8a6",
+      "name": "Paper Cups",
+      "shelf_id": "B1",
+      "quantity": 10,
+      "expiry_date": null,
+      "category": "Paper Cup",
+      "created_at": "2026-03-20T11:47:12.236879",
+      "updated_at": "2026-03-20T11:47:12.236879"
+    },
+    {
+      "id": "item-b9572da4",
+      "name": "Kitkat",
+      "shelf_id": "C3",
+      "quantity": 9,
+      "expiry_date": null,
+      "category": "Chocolate",
+      "created_at": "2026-03-20T11:51:09.179955",
+      "updated_at": "2026-03-20T11:51:09.179955"
+    }
+  ],
+  "history": [
+    {
+      "id": "hist-001",
+      "item_id": "item-001",
+      "item_name": "Coffee Beans",
+      "action": "add",
+      "quantity_change": 30,
+      "previous_quantity": 0,
+      "new_quantity": 30,
+      "timestamp": "2026-03-01T10:00:00"
+    },
+    {
+      "id": "hist-002",
+      "item_id": "item-001",
+      "item_name": "Coffee Beans",
+      "action": "update",
+      "quantity_change": -5,
+      "previous_quantity": 30,
+      "new_quantity": 25,
+      "timestamp": "2026-03-10T14:00:00"
+    },
+    {
+      "id": "hist-003",
+      "item_id": "item-003",
+      "item_name": "Sugar",
+      "action": "add",
+      "quantity_change": 10,
+      "previous_quantity": 0,
+      "new_quantity": 10,
+      "timestamp": "2026-03-02T10:00:00"
+    },
+    {
+      "id": "hist-004",
+      "item_id": "item-003",
+      "item_name": "Sugar",
+      "action": "update",
+      "quantity_change": -7,
+      "previous_quantity": 10,
+      "new_quantity": 3,
+      "timestamp": "2026-03-15T09:00:00"
+    },
+    {
+      "id": "hist-005",
+      "item_id": "item-005",
+      "item_name": "Paper Cups",
+      "action": "add",
+      "quantity_change": 500,
+      "previous_quantity": 0,
+      "new_quantity": 500,
+      "timestamp": "2026-03-05T10:00:00"
+    },
+    {
+      "id": "hist-006",
+      "item_id": "item-005",
+      "item_name": "Paper Cups",
+      "action": "update",
+      "quantity_change": -300,
+      "previous_quantity": 500,
+      "new_quantity": 200,
+      "timestamp": "2026-03-16T11:00:00"
+    },
+    {
+      "id": "hist-007",
+      "item_id": "item-012",
+      "item_name": "Oat Milk",
+      "action": "add",
+      "quantity_change": 10,
+      "previous_quantity": 0,
+      "new_quantity": 10,
+      "timestamp": "2026-03-15T10:00:00"
+    },
+    {
+      "id": "hist-008",
+      "item_id": "item-007",
+      "item_name": "Chocolate Syrup",
+      "action": "add",
+      "quantity_change": 12,
+      "previous_quantity": 0,
+      "new_quantity": 12,
+      "timestamp": "2026-03-06T10:00:00"
+    },
+    {
+      "id": "hist-009",
+      "item_id": "item-007",
+      "item_name": "Chocolate Syrup",
+      "action": "update",
+      "quantity_change": -8,
+      "previous_quantity": 12,
+      "new_quantity": 4,
+      "timestamp": "2026-03-14T16:00:00"
+    },
+    {
+      "id": "hist-010",
+      "item_id": "item-011",
+      "item_name": "Cinnamon Powder",
+      "action": "add",
+      "quantity_change": 5,
+      "previous_quantity": 0,
+      "new_quantity": 5,
+      "timestamp": "2026-03-12T10:00:00"
+    },
+    {
+      "id": "hist-011",
+      "item_id": "item-011",
+      "item_name": "Cinnamon Powder",
+      "action": "update",
+      "quantity_change": -4,
+      "previous_quantity": 5,
+      "new_quantity": 1,
+      "timestamp": "2026-03-17T15:00:00"
+    },
+    {
+      "id": "hist-012",
+      "item_id": "item-002",
+      "item_name": "Green Tea",
+      "action": "add",
+      "quantity_change": 20,
+      "previous_quantity": 0,
+      "new_quantity": 20,
+      "timestamp": "2026-03-01T10:30:00"
+    },
+    {
+      "id": "hist-013",
+      "item_id": "item-002",
+      "item_name": "Green Tea",
+      "action": "update",
+      "quantity_change": -5,
+      "previous_quantity": 20,
+      "new_quantity": 15,
+      "timestamp": "2026-03-13T11:00:00"
+    },
+    {
+      "id": "hist-020d570aa",
+      "item_id": "item-005",
+      "item_name": "Paper Cups",
+      "action": "update",
+      "quantity_change": 10,
+      "previous_quantity": 200,
+      "new_quantity": 210,
+      "timestamp": "2026-03-18T23:11:47.070420"
+    },
+    {
+      "id": "hist-48929cda",
+      "item_id": "item-005",
+      "item_name": "Paper Cups",
+      "action": "update",
+      "quantity_change": 10,
+      "previous_quantity": 210,
+      "new_quantity": 220,
+      "timestamp": "2026-03-19T02:20:09.200160"
+    },
+    {
+      "id": "hist-a93687a5",
+      "item_id": "item-96696b06",
+      "item_name": "Raw Clover Honey",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T02:22:16.891023"
+    },
+    {
+      "id": "hist-2538d0f6",
+      "item_id": "item-237347d5",
+      "item_name": "Arabica Coffee (Aegica Blend)",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:12:15.878650"
+    },
+    {
+      "id": "hist-2b54eb78",
+      "item_id": "item-60d9f97a",
+      "item_name": "Granulated Sugar (Blue Bag, 2Kg)",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T13:12:27.676637"
+    },
+    {
+      "id": "hist-bb8fc2dc",
+      "item_id": "item-cce3098c",
+      "item_name": "Domino Brown Sugar",
+      "action": "delete",
+      "quantity_change": -3,
+      "previous_quantity": 3,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:12:40.407980"
+    },
+    {
+      "id": "hist-334ae15f",
+      "item_id": "item-96696b06",
+      "item_name": "Raw Clover Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 4,
+      "new_quantity": 5,
+      "timestamp": "2026-03-19T13:16:53.773949"
+    },
+    {
+      "id": "hist-5d3e5acf",
+      "item_id": "item-05ff5a68",
+      "item_name": "Organic Wildflower Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 2,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T13:16:53.793475"
+    },
+    {
+      "id": "hist-6cd6b52a",
+      "item_id": "item-9b937f36",
+      "item_name": "Honey",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T13:16:53.824450"
+    },
+    {
+      "id": "hist-bcdbcbe7",
+      "item_id": "item-09961e74",
+      "item_name": "Pure Natural Honey",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 4,
+      "new_quantity": 6,
+      "timestamp": "2026-03-19T13:16:53.848465"
+    },
+    {
+      "id": "hist-a1ddc601",
+      "item_id": "item-f3e3963a",
+      "item_name": "Local Honey (Large Jar)",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 4,
+      "new_quantity": 5,
+      "timestamp": "2026-03-19T13:16:53.883245"
+    },
+    {
+      "id": "hist-44b5396c",
+      "item_id": "item-2a51b0e3",
+      "item_name": "Granulated Sugar (Brown Bag, 2Kg)",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 1,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T13:16:53.907213"
+    },
+    {
+      "id": "hist-f6d673d3",
+      "item_id": "item-104c3b2d",
+      "item_name": "Local Brew Coffee",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T13:16:53.938142"
+    },
+    {
+      "id": "hist-a8374fe7",
+      "item_id": "item-f7918f5b",
+      "item_name": "Arabica Coffee (Blue Bag)",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T13:16:54.120104"
+    },
+    {
+      "id": "hist-df100942",
+      "item_id": "item-89360645",
+      "item_name": "Arabica Coffee (Brown Bag)",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T13:16:54.247337"
+    },
+    {
+      "id": "hist-2db449a8",
+      "item_id": "item-62f28ca5",
+      "item_name": "Arabica Coffee Aegica Blend (White Bag)",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 2,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T13:16:54.390602"
+    },
+    {
+      "id": "hist-724d7d2a",
+      "item_id": "item-807d125f",
+      "item_name": "Chocolate Blend Coffee",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T13:16:54.439289"
+    },
+    {
+      "id": "hist-3e38a88a",
+      "item_id": "item-165b331e",
+      "item_name": "C&H Powdered Sugar",
+      "action": "delete",
+      "quantity_change": -6,
+      "previous_quantity": 6,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:20:42.012235"
+    },
+    {
+      "id": "hist-2e8bd1f2",
+      "item_id": "item-c26e5a47",
+      "item_name": "Domino Granulated Sugar",
+      "action": "delete",
+      "quantity_change": -3,
+      "previous_quantity": 3,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:27:17.798806"
+    },
+    {
+      "id": "hist-e234cfa1",
+      "item_id": "item-60d9f97a",
+      "item_name": "Granulated Sugar (Blue Bag, 2Kg)",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:27:24.467306"
+    },
+    {
+      "id": "hist-4884ab6f",
+      "item_id": "item-d571c1a1",
+      "item_name": "Granulated Sugar (Brown Bag)",
+      "action": "delete",
+      "quantity_change": -3,
+      "previous_quantity": 3,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:27:29.362067"
+    },
+    {
+      "id": "hist-7b7e4136",
+      "item_id": "item-2a51b0e3",
+      "item_name": "Granulated Sugar (Brown Bag, 2Kg)",
+      "action": "delete",
+      "quantity_change": -3,
+      "previous_quantity": 3,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:27:31.424288"
+    },
+    {
+      "id": "hist-94a224d7",
+      "item_id": "item-51e945d2",
+      "item_name": "Granulated Sugar (White Bag, 2Kg)",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:27:35.708436"
+    },
+    {
+      "id": "hist-fd787f32",
+      "item_id": "item-e063ab58",
+      "item_name": "C&H Brown Sugar",
+      "action": "delete",
+      "quantity_change": -6,
+      "previous_quantity": 6,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:27:42.438861"
+    },
+    {
+      "id": "hist-dded0fc9",
+      "item_id": "item-43f5081a",
+      "item_name": "Granulated Sugar (White Bag)",
+      "action": "delete",
+      "quantity_change": -5,
+      "previous_quantity": 5,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:27:44.610312"
+    },
+    {
+      "id": "hist-4a221738",
+      "item_id": "item-70fca0a9",
+      "item_name": "Granulated Sugar (White/Blue Bag)",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:27:46.779718"
+    },
+    {
+      "id": "hist-9fd8dfbb",
+      "item_id": "item-9504d173",
+      "item_name": "Arabica Coffee (Aero Blend)",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:04.302257"
+    },
+    {
+      "id": "hist-bdc30c97",
+      "item_id": "item-f7918f5b",
+      "item_name": "Arabica Coffee (Blue Bag)",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:06.336206"
+    },
+    {
+      "id": "hist-8afa6efb",
+      "item_id": "item-89360645",
+      "item_name": "Arabica Coffee (Brown Bag)",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:08.085149"
+    },
+    {
+      "id": "hist-21f2bc2c",
+      "item_id": "item-45fea438",
+      "item_name": "Arabica Coffee (Light Roast)",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:10.518005"
+    },
+    {
+      "id": "hist-4c7be11d",
+      "item_id": "item-1b3ec18f",
+      "item_name": "Arabica Coffee (Medium Roast)",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:18.535485"
+    },
+    {
+      "id": "hist-349bdac0",
+      "item_id": "item-8c746dac",
+      "item_name": "Arabica Coffee Aegica Blend (Brown Bag)",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:20.432212"
+    },
+    {
+      "id": "hist-28260779",
+      "item_id": "item-62f28ca5",
+      "item_name": "Arabica Coffee Aegica Blend (White Bag)",
+      "action": "delete",
+      "quantity_change": -3,
+      "previous_quantity": 3,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:22.240819"
+    },
+    {
+      "id": "hist-851ca09c",
+      "item_id": "item-807d125f",
+      "item_name": "Chocolate Blend Coffee",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:24.754148"
+    },
+    {
+      "id": "hist-8fa33565",
+      "item_id": "item-104c3b2d",
+      "item_name": "Local Brew Coffee",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:26.852210"
+    },
+    {
+      "id": "hist-6a547143",
+      "item_id": "item-894fedbc",
+      "item_name": "Local Brew Coffee (Multi-Origin)",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:29.089252"
+    },
+    {
+      "id": "hist-fd71572d",
+      "item_id": "item-e25ec5ae",
+      "item_name": "Peet'S Coffee (Dark Roast)",
+      "action": "delete",
+      "quantity_change": -4,
+      "previous_quantity": 4,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:31.259732"
+    },
+    {
+      "id": "hist-9273c4ca",
+      "item_id": "item-3ccb99ea",
+      "item_name": "Stumptown Coffee (Holiday)",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:33.239078"
+    },
+    {
+      "id": "hist-06a6a64b",
+      "item_id": "item-fc01c991",
+      "item_name": "Stumptown Coffee (Roast)",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:35.456001"
+    },
+    {
+      "id": "hist-3948e14a",
+      "item_id": "item-de1cef58",
+      "item_name": "Stumptown Coffee Roasters Holiday",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:37.141722"
+    },
+    {
+      "id": "hist-4f8cf467",
+      "item_id": "item-5dc80e8d",
+      "item_name": "Stumptown Coffee Roasters Roast",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:38.973255"
+    },
+    {
+      "id": "hist-e7ee4039",
+      "item_id": "item-5f550ebe",
+      "item_name": "Cook Brothers Honey",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:49.533976"
+    },
+    {
+      "id": "hist-4d1c15a4",
+      "item_id": "item-f6e13e8e",
+      "item_name": "Cook'S Pure Honey",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:51.554621"
+    },
+    {
+      "id": "hist-1aeec1c9",
+      "item_id": "item-9b937f36",
+      "item_name": "Honey",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:53.714079"
+    },
+    {
+      "id": "hist-afb12b3c",
+      "item_id": "item-f3e3963a",
+      "item_name": "Local Honey (Large Jar)",
+      "action": "delete",
+      "quantity_change": -5,
+      "previous_quantity": 5,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:56.129604"
+    },
+    {
+      "id": "hist-2c78e1d4",
+      "item_id": "item-b9baf77d",
+      "item_name": "Local Honey (Small Jar)",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:57.912281"
+    },
+    {
+      "id": "hist-431a1a16",
+      "item_id": "item-05ff5a68",
+      "item_name": "Organic Wildflower Honey",
+      "action": "delete",
+      "quantity_change": -3,
+      "previous_quantity": 3,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:28:59.720488"
+    },
+    {
+      "id": "hist-8f4c545e",
+      "item_id": "item-09961e74",
+      "item_name": "Pure Natural Honey",
+      "action": "delete",
+      "quantity_change": -6,
+      "previous_quantity": 6,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:29:01.815716"
+    },
+    {
+      "id": "hist-2fc4eef4",
+      "item_id": "item-96696b06",
+      "item_name": "Raw Clover Honey",
+      "action": "delete",
+      "quantity_change": -5,
+      "previous_quantity": 5,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T13:29:04.089552"
+    },
+    {
+      "id": "hist-a611d1ec",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T13:38:26.539845"
+    },
+    {
+      "id": "hist-f20d79d8",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 2,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T13:38:26.570181"
+    },
+    {
+      "id": "hist-14f8e43c",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 3,
+      "new_quantity": 4,
+      "timestamp": "2026-03-19T13:38:26.602986"
+    },
+    {
+      "id": "hist-75eb089e",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 4,
+      "new_quantity": 7,
+      "timestamp": "2026-03-19T13:38:26.634256"
+    },
+    {
+      "id": "hist-a6c4c674",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 7,
+      "new_quantity": 9,
+      "timestamp": "2026-03-19T13:38:26.753025"
+    },
+    {
+      "id": "hist-f5460415",
+      "item_id": "item-003",
+      "item_name": "Sugar",
+      "action": "update",
+      "quantity_change": 6,
+      "previous_quantity": 3,
+      "new_quantity": 9,
+      "timestamp": "2026-03-19T13:38:26.775511"
+    },
+    {
+      "id": "hist-8078e2d7",
+      "item_id": "item-003",
+      "item_name": "Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 9,
+      "new_quantity": 12,
+      "timestamp": "2026-03-19T13:38:26.805064"
+    },
+    {
+      "id": "hist-1d88710a",
+      "item_id": "item-003",
+      "item_name": "Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 12,
+      "new_quantity": 15,
+      "timestamp": "2026-03-19T13:38:26.826273"
+    },
+    {
+      "id": "hist-b6a11d70",
+      "item_id": "item-003",
+      "item_name": "Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 15,
+      "new_quantity": 18,
+      "timestamp": "2026-03-19T13:38:26.852020"
+    },
+    {
+      "id": "hist-6f522041",
+      "item_id": "item-063f8f84",
+      "item_name": "Peet'S Coffee",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T13:38:26.877224"
+    },
+    {
+      "id": "hist-963e0c14",
+      "item_id": "item-62420449",
+      "item_name": "Stumptown Coffee Roasters Holiday",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T13:38:26.899935"
+    },
+    {
+      "id": "hist-048e99c0",
+      "item_id": "item-192ad203",
+      "item_name": "Stumptown Coffee Roasters Roast",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T13:38:26.917972"
+    },
+    {
+      "id": "hist-7a4d7449",
+      "item_id": "item-735b76e1",
+      "item_name": "Local Brew Coffee",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T13:38:26.936435"
+    },
+    {
+      "id": "hist-b0daaacf",
+      "item_id": "item-153f08a4",
+      "item_name": "Arabica Coffee",
+      "action": "add",
+      "quantity_change": 3,
+      "previous_quantity": 0,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T13:38:26.961063"
+    },
+    {
+      "id": "hist-1fd3f90a",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 9,
+      "new_quantity": 10,
+      "timestamp": "2026-03-19T13:39:35.854900"
+    },
+    {
+      "id": "hist-279dc557",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 10,
+      "new_quantity": 11,
+      "timestamp": "2026-03-19T13:39:35.888427"
+    },
+    {
+      "id": "hist-0303179d",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 11,
+      "new_quantity": 13,
+      "timestamp": "2026-03-19T13:39:36.018938"
+    },
+    {
+      "id": "hist-71a7bbac",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 13,
+      "new_quantity": 15,
+      "timestamp": "2026-03-19T13:39:36.229147"
+    },
+    {
+      "id": "hist-6a556fd6",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 15,
+      "new_quantity": 16,
+      "timestamp": "2026-03-19T13:39:36.347941"
+    },
+    {
+      "id": "hist-f020e951",
+      "item_id": "item-003",
+      "item_name": "Sugar",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 18,
+      "new_quantity": 20,
+      "timestamp": "2026-03-19T13:39:36.522352"
+    },
+    {
+      "id": "hist-0d7b0384",
+      "item_id": "item-735b76e1",
+      "item_name": "Local Brew Coffee",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T13:39:36.586925"
+    },
+    {
+      "id": "hist-c57a2ef2",
+      "item_id": "item-153f08a4",
+      "item_name": "Arabica Coffee",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 3,
+      "new_quantity": 5,
+      "timestamp": "2026-03-19T13:39:36.619091"
+    },
+    {
+      "id": "hist-af5bad71",
+      "item_id": "item-441db34e",
+      "item_name": "Arabica Blend Coffee",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T13:39:36.648209"
+    },
+    {
+      "id": "hist-7eef3901",
+      "item_id": "item-cae7d881",
+      "item_name": "Chocolate Peanut",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T13:39:36.672956"
+    },
+    {
+      "id": "hist-7b6bb410",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 16,
+      "new_quantity": 17,
+      "timestamp": "2026-03-19T14:02:59.706065"
+    },
+    {
+      "id": "hist-72b48d14",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 17,
+      "new_quantity": 18,
+      "timestamp": "2026-03-19T14:02:59.720598"
+    },
+    {
+      "id": "hist-2eb8d80f",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 18,
+      "new_quantity": 20,
+      "timestamp": "2026-03-19T14:02:59.732592"
+    },
+    {
+      "id": "hist-1b5c99bf",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 20,
+      "new_quantity": 22,
+      "timestamp": "2026-03-19T14:02:59.744682"
+    },
+    {
+      "id": "hist-a0ad3c64",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 22,
+      "new_quantity": 23,
+      "timestamp": "2026-03-19T14:02:59.754787"
+    },
+    {
+      "id": "hist-a70e9164",
+      "item_id": "item-ab3b576e",
+      "item_name": "Sugar",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T14:02:59.766013"
+    },
+    {
+      "id": "hist-b84c2231",
+      "item_id": "item-735b76e1",
+      "item_name": "Local Brew Coffee",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 2,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T14:02:59.784553"
+    },
+    {
+      "id": "hist-827336ad",
+      "item_id": "item-153f08a4",
+      "item_name": "Arabica Coffee",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 5,
+      "new_quantity": 7,
+      "timestamp": "2026-03-19T14:02:59.805940"
+    },
+    {
+      "id": "hist-5c72e6b7",
+      "item_id": "item-441db34e",
+      "item_name": "Arabica Blend Coffee",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T14:02:59.818582"
+    },
+    {
+      "id": "hist-9ae9546e",
+      "item_id": "item-cae7d881",
+      "item_name": "Chocolate Peanut",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T14:02:59.830382"
+    },
+    {
+      "id": "hist-c0a573ac",
+      "item_id": "item-005",
+      "item_name": "Paper Cups",
+      "action": "update",
+      "quantity_change": 10,
+      "previous_quantity": 220,
+      "new_quantity": 230,
+      "timestamp": "2026-03-19T16:30:05.984112"
+    },
+    {
+      "id": "hist-53858d8c",
+      "item_id": "item-001",
+      "item_name": "Coffee Beans",
+      "action": "update",
+      "quantity_change": -20,
+      "previous_quantity": 25,
+      "new_quantity": 5,
+      "timestamp": "2026-03-19T16:52:02.994141"
+    },
+    {
+      "id": "hist-8827db7d",
+      "item_id": "item-003",
+      "item_name": "Sugar",
+      "action": "update",
+      "quantity_change": -17,
+      "previous_quantity": 20,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T16:52:02.999161"
+    },
+    {
+      "id": "hist-1d6fbcb3",
+      "item_id": "item-b6bc5264",
+      "item_name": "NonExistent Item XYZ",
+      "action": "add",
+      "quantity_change": 3,
+      "previous_quantity": 0,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T16:52:20.069802"
+    },
+    {
+      "id": "hist-f4c182c3",
+      "item_id": "item-1f54ea48",
+      "item_name": "Nabi Clover Honey",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T16:59:11.415254"
+    },
+    {
+      "id": "hist-0dfee1ff",
+      "item_id": "item-949c4108",
+      "item_name": "Catalpa Wildflower Honey",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T16:59:11.434255"
+    },
+    {
+      "id": "hist-c4e9e7b1",
+      "item_id": "item-291db0ff",
+      "item_name": "Acacia Honey",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T16:59:11.445654"
+    },
+    {
+      "id": "hist-1b82b787",
+      "item_id": "item-1bcfd2a9",
+      "item_name": "Pure Natural Honey",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T16:59:11.460839"
+    },
+    {
+      "id": "hist-ffda4fd3",
+      "item_id": "item-bf078a22",
+      "item_name": "Local Honey",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T16:59:11.473007"
+    },
+    {
+      "id": "hist-f284fc81",
+      "item_id": "item-b73b1fdc",
+      "item_name": "Granulated Sugar",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T16:59:11.485640"
+    },
+    {
+      "id": "hist-4f780627",
+      "item_id": "item-735b76e1",
+      "item_name": "Local Brew Coffee",
+      "action": "update",
+      "quantity_change": -2,
+      "previous_quantity": 3,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T16:59:11.498923"
+    },
+    {
+      "id": "hist-3e6e7814",
+      "item_id": "item-153f08a4",
+      "item_name": "Arabica Coffee",
+      "action": "update",
+      "quantity_change": -5,
+      "previous_quantity": 7,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T16:59:11.511424"
+    },
+    {
+      "id": "hist-a13e337f",
+      "item_id": "item-441db34e",
+      "item_name": "Arabica Blend Coffee",
+      "action": "update",
+      "quantity_change": -1,
+      "previous_quantity": 2,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T16:59:11.523362"
+    },
+    {
+      "id": "hist-b7129ebf",
+      "item_id": "item-cae7d881",
+      "item_name": "Chocolate Peanut",
+      "action": "update",
+      "quantity_change": -1,
+      "previous_quantity": 2,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T16:59:11.535798"
+    },
+    {
+      "id": "hist-c1673b01",
+      "item_id": "item-cc661455",
+      "item_name": "Raw Clover Honey",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T17:02:32.331294"
+    },
+    {
+      "id": "hist-88f331f3",
+      "item_id": "item-782a2d04",
+      "item_name": "Organic Wildflower Honey",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:02:32.347143"
+    },
+    {
+      "id": "hist-57441d85",
+      "item_id": "item-8ddff067",
+      "item_name": "Cook Brothers Honey",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:02:32.359154"
+    },
+    {
+      "id": "hist-90c25807",
+      "item_id": "item-bf078a22",
+      "item_name": "Local Honey",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 1,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T17:02:32.372518"
+    },
+    {
+      "id": "hist-2fea4e62",
+      "item_id": "item-1bcfd2a9",
+      "item_name": "Pure Natural Honey",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 2,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T17:02:32.396275"
+    },
+    {
+      "id": "hist-3ec4fa2a",
+      "item_id": "item-b73b1fdc",
+      "item_name": "Granulated Sugar",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 2,
+      "new_quantity": 4,
+      "timestamp": "2026-03-19T17:02:32.411096"
+    },
+    {
+      "id": "hist-a2bc95fb",
+      "item_id": "item-9b122317",
+      "item_name": "Domino Brown Sugar",
+      "action": "add",
+      "quantity_change": 3,
+      "previous_quantity": 0,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T17:02:32.429471"
+    },
+    {
+      "id": "hist-7764c6ce",
+      "item_id": "item-7246e5b0",
+      "item_name": "Brown Sugar",
+      "action": "add",
+      "quantity_change": 3,
+      "previous_quantity": 0,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T17:02:32.443264"
+    },
+    {
+      "id": "hist-51c15709",
+      "item_id": "item-142bd37a",
+      "item_name": "Powdered Sugar",
+      "action": "add",
+      "quantity_change": 3,
+      "previous_quantity": 0,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T17:02:32.457003"
+    },
+    {
+      "id": "hist-a20114ba",
+      "item_id": "item-063f8f84",
+      "item_name": "Peet'S Coffee",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 2,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T17:02:32.469383"
+    },
+    {
+      "id": "hist-93880627",
+      "item_id": "item-62420449",
+      "item_name": "Stumptown Coffee Roasters Holiday",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:02:32.484549"
+    },
+    {
+      "id": "hist-d393da4b",
+      "item_id": "item-192ad203",
+      "item_name": "Stumptown Coffee Roasters Roast",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:02:32.498706"
+    },
+    {
+      "id": "hist-dd081c6b",
+      "item_id": "item-735b76e1",
+      "item_name": "Local Brew Coffee",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:02:32.514710"
+    },
+    {
+      "id": "hist-261cf1c0",
+      "item_id": "item-153f08a4",
+      "item_name": "Arabica Coffee",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 2,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T17:02:32.528684"
+    },
+    {
+      "id": "hist-5eb1ad9f",
+      "item_id": "item-441db34e",
+      "item_name": "Arabica Blend Coffee",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:02:32.539395"
+    },
+    {
+      "id": "hist-51abd129",
+      "item_id": "item-1f54ea48",
+      "item_name": "Nabi Clover Honey",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:04:24.461494"
+    },
+    {
+      "id": "hist-b0119d15",
+      "item_id": "item-949c4108",
+      "item_name": "Catalpa Wildflower Honey",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:04:24.474520"
+    },
+    {
+      "id": "hist-93803ac6",
+      "item_id": "item-291db0ff",
+      "item_name": "Acacia Honey",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 2,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T17:04:24.491667"
+    },
+    {
+      "id": "hist-4c5e2353",
+      "item_id": "item-1bcfd2a9",
+      "item_name": "Pure Natural Honey",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 2,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T17:04:24.504319"
+    },
+    {
+      "id": "hist-7321505d",
+      "item_id": "item-bf078a22",
+      "item_name": "Local Honey",
+      "action": "update",
+      "quantity_change": -2,
+      "previous_quantity": 3,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:04:24.517708"
+    },
+    {
+      "id": "hist-7f99e4aa",
+      "item_id": "item-b73b1fdc",
+      "item_name": "Granulated Sugar",
+      "action": "update",
+      "quantity_change": -2,
+      "previous_quantity": 4,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T17:04:24.533228"
+    },
+    {
+      "id": "hist-cc15555a",
+      "item_id": "item-735b76e1",
+      "item_name": "Local Brew Coffee",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:04:24.558592"
+    },
+    {
+      "id": "hist-bcc5006f",
+      "item_id": "item-153f08a4",
+      "item_name": "Arabica Coffee",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 2,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T17:04:24.580742"
+    },
+    {
+      "id": "hist-2c3e10ce",
+      "item_id": "item-441db34e",
+      "item_name": "Arabica Blend Coffee",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:04:24.605775"
+    },
+    {
+      "id": "hist-a3778f60",
+      "item_id": "item-cae7d881",
+      "item_name": "Chocolate Peanut",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T17:04:24.618125"
+    },
+    {
+      "id": "hist-0c589a6f",
+      "item_id": "item-441db34e",
+      "item_name": "Arabica Blend Coffee",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:15:50.387837"
+    },
+    {
+      "id": "hist-174a91b6",
+      "item_id": "item-153f08a4",
+      "item_name": "Arabica Coffee",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:15:52.914649"
+    },
+    {
+      "id": "hist-43598a0e",
+      "item_id": "item-735b76e1",
+      "item_name": "Local Brew Coffee",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:15:54.978964"
+    },
+    {
+      "id": "hist-00e4b522",
+      "item_id": "item-192ad203",
+      "item_name": "Stumptown Coffee Roasters Roast",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:15:58.333082"
+    },
+    {
+      "id": "hist-0d5a1c63",
+      "item_id": "item-62420449",
+      "item_name": "Stumptown Coffee Roasters Holiday",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:03.105037"
+    },
+    {
+      "id": "hist-351d35e3",
+      "item_id": "item-063f8f84",
+      "item_name": "Peet'S Coffee",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:05.086449"
+    },
+    {
+      "id": "hist-aa89e37f",
+      "item_id": "item-92989bdb",
+      "item_name": "Honey",
+      "action": "delete",
+      "quantity_change": -23,
+      "previous_quantity": 23,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:18.042358"
+    },
+    {
+      "id": "hist-133315c3",
+      "item_id": "item-8ddff067",
+      "item_name": "Cook Brothers Honey",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:20.780802"
+    },
+    {
+      "id": "hist-95e9084b",
+      "item_id": "item-291db0ff",
+      "item_name": "Acacia Honey",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:23.770995"
+    },
+    {
+      "id": "hist-714e426a",
+      "item_id": "item-949c4108",
+      "item_name": "Catalpa Wildflower Honey",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:27.955227"
+    },
+    {
+      "id": "hist-d9e43659",
+      "item_id": "item-1f54ea48",
+      "item_name": "Nabi Clover Honey",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:33.505242"
+    },
+    {
+      "id": "hist-3b2e5861",
+      "item_id": "item-bf078a22",
+      "item_name": "Local Honey",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:35.991636"
+    },
+    {
+      "id": "hist-9ec8a17c",
+      "item_id": "item-782a2d04",
+      "item_name": "Organic Wildflower Honey",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:37.953150"
+    },
+    {
+      "id": "hist-5f072c5b",
+      "item_id": "item-1bcfd2a9",
+      "item_name": "Pure Natural Honey",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:39.646908"
+    },
+    {
+      "id": "hist-667f70b2",
+      "item_id": "item-cc661455",
+      "item_name": "Raw Clover Honey",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:16:41.616911"
+    },
+    {
+      "id": "hist-3c5cb5bc",
+      "item_id": "item-ab3b576e",
+      "item_name": "Sugar",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:28:03.063863"
+    },
+    {
+      "id": "hist-7cbadbf1",
+      "item_id": "item-7246e5b0",
+      "item_name": "Brown Sugar",
+      "action": "delete",
+      "quantity_change": -3,
+      "previous_quantity": 3,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:28:04.783832"
+    },
+    {
+      "id": "hist-d087143f",
+      "item_id": "item-b6bc5264",
+      "item_name": "NonExistent Item XYZ",
+      "action": "delete",
+      "quantity_change": -3,
+      "previous_quantity": 3,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T17:28:21.134016"
+    },
+    {
+      "id": "hist-f2ee787e",
+      "item_id": "item-005",
+      "item_name": "Paper Cups",
+      "action": "delete",
+      "quantity_change": -230,
+      "previous_quantity": 230,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T18:55:57.398315"
+    },
+    {
+      "id": "hist-2f4ca489",
+      "item_id": "item-007",
+      "item_name": "Chocolate Syrup",
+      "action": "delete",
+      "quantity_change": -4,
+      "previous_quantity": 4,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T21:44:43.641255"
+    },
+    {
+      "id": "hist-970e6aaa",
+      "item_id": "item-cae7d881",
+      "item_name": "Chocolate Peanut",
+      "action": "delete",
+      "quantity_change": -1,
+      "previous_quantity": 1,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T21:44:52.797871"
+    },
+    {
+      "id": "hist-d891e683",
+      "item_id": "item-006",
+      "item_name": "Napkins",
+      "action": "delete",
+      "quantity_change": -150,
+      "previous_quantity": 150,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T21:45:01.463695"
+    },
+    {
+      "id": "hist-4874f807",
+      "item_id": "item-009",
+      "item_name": "Disposable Lids",
+      "action": "delete",
+      "quantity_change": -300,
+      "previous_quantity": 300,
+      "new_quantity": 0,
+      "timestamp": "2026-03-19T23:11:16.055248"
+    },
+    {
+      "id": "hist-5cb16051",
+      "item_id": "item-c9f76a99",
+      "item_name": "Java Bean Co. - Single Origin",
+      "action": "add",
+      "quantity_change": 3,
+      "previous_quantity": 0,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T23:55:03.383792"
+    },
+    {
+      "id": "hist-b66bfe5c",
+      "item_id": "item-f52dc81f",
+      "item_name": "Java Bean Co. - Ground Coffee",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T23:55:03.394851"
+    },
+    {
+      "id": "hist-3f7c71cc",
+      "item_id": "item-64f83fa7",
+      "item_name": "Nestle Milk Powder",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T23:55:03.407961"
+    },
+    {
+      "id": "hist-a41eabe2",
+      "item_id": "item-b61d2218",
+      "item_name": "Carnation Milk Product",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T23:55:03.424176"
+    },
+    {
+      "id": "hist-ecc43f87",
+      "item_id": "item-15d2373c",
+      "item_name": "Oatly! The Original Oat-Milk",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T23:55:03.441046"
+    },
+    {
+      "id": "hist-b054accb",
+      "item_id": "item-48890f6e",
+      "item_name": "Oatly! Barista Edition Oat-Milk",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T23:55:03.453760"
+    },
+    {
+      "id": "hist-2ceb75fc",
+      "item_id": "item-d9bbbb86",
+      "item_name": "Golden Bee Honey",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T23:55:03.462059"
+    },
+    {
+      "id": "hist-6bca56fb",
+      "item_id": "item-853a46a0",
+      "item_name": "Gold Cinnamon Powder",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T23:55:03.471182"
+    },
+    {
+      "id": "hist-232ba75e",
+      "item_id": "item-b473a5dd",
+      "item_name": "Mccormick Pure Vanilla Extract",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-19T23:55:03.485683"
+    },
+    {
+      "id": "hist-212e718c",
+      "item_id": "item-0dd3725e",
+      "item_name": "Domino Brown Sugar",
+      "action": "add",
+      "quantity_change": 3,
+      "previous_quantity": 0,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T23:55:03.500583"
+    },
+    {
+      "id": "hist-d3a24b5f",
+      "item_id": "item-60030543",
+      "item_name": "Chef'S Best Choice Granulated Sugar",
+      "action": "add",
+      "quantity_change": 3,
+      "previous_quantity": 0,
+      "new_quantity": 3,
+      "timestamp": "2026-03-19T23:55:03.519110"
+    },
+    {
+      "id": "hist-7802bd0f",
+      "item_id": "item-7886c370",
+      "item_name": "Tate Lyle Powdered Sugar",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-19T23:55:03.532539"
+    },
+    {
+      "id": "hist-b7f8a821",
+      "item_id": "item-446ceced",
+      "item_name": "English Breakfast Tea",
+      "action": "add",
+      "quantity_change": 4,
+      "previous_quantity": 0,
+      "new_quantity": 4,
+      "timestamp": "2026-03-19T23:55:03.557801"
+    },
+    {
+      "id": "hist-d034a903",
+      "item_id": "item-853a46a0",
+      "item_name": "Gold Cinnamon Powder",
+      "action": "update",
+      "quantity_change": 4,
+      "previous_quantity": 1,
+      "new_quantity": 5,
+      "timestamp": "2026-03-20T00:16:53.544456"
+    },
+    {
+      "id": "hist-225410ce",
+      "item_id": "item-c9f76a99",
+      "item_name": "Java Bean Co. - Single Origin",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 3,
+      "new_quantity": 6,
+      "timestamp": "2026-03-20T00:18:47.020741"
+    },
+    {
+      "id": "hist-720f411b",
+      "item_id": "item-f52dc81f",
+      "item_name": "Java Bean Co. - Ground Coffee",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 2,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T00:18:47.035645"
+    },
+    {
+      "id": "hist-f030557e",
+      "item_id": "item-64f83fa7",
+      "item_name": "Nestle Milk Powder",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T00:18:47.049863"
+    },
+    {
+      "id": "hist-fc54f0c0",
+      "item_id": "item-b61d2218",
+      "item_name": "Carnation Milk Product",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T00:18:47.063852"
+    },
+    {
+      "id": "hist-d0a48699",
+      "item_id": "item-15d2373c",
+      "item_name": "Oatly! The Original Oat-Milk",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 2,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T00:18:47.077666"
+    },
+    {
+      "id": "hist-f77ede96",
+      "item_id": "item-48890f6e",
+      "item_name": "Oatly! Barista Edition Oat-Milk",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 2,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T00:18:47.091526"
+    },
+    {
+      "id": "hist-5f7bedde",
+      "item_id": "item-d9bbbb86",
+      "item_name": "Golden Bee Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T00:18:47.104626"
+    },
+    {
+      "id": "hist-575db4a7",
+      "item_id": "item-853a46a0",
+      "item_name": "Gold Cinnamon Powder",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 5,
+      "new_quantity": 6,
+      "timestamp": "2026-03-20T00:18:47.118719"
+    },
+    {
+      "id": "hist-b87a3743",
+      "item_id": "item-b473a5dd",
+      "item_name": "Mccormick Pure Vanilla Extract",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T00:18:47.132053"
+    },
+    {
+      "id": "hist-310b33f8",
+      "item_id": "item-0dd3725e",
+      "item_name": "Domino Brown Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 3,
+      "new_quantity": 6,
+      "timestamp": "2026-03-20T00:18:47.144125"
+    },
+    {
+      "id": "hist-c59eb698",
+      "item_id": "item-60030543",
+      "item_name": "Chef'S Best Choice Granulated Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 3,
+      "new_quantity": 6,
+      "timestamp": "2026-03-20T00:18:47.157819"
+    },
+    {
+      "id": "hist-c4588066",
+      "item_id": "item-7886c370",
+      "item_name": "Tate Lyle Powdered Sugar",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 2,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T00:18:47.170411"
+    },
+    {
+      "id": "hist-7041e1b4",
+      "item_id": "item-446ceced",
+      "item_name": "English Breakfast Tea",
+      "action": "update",
+      "quantity_change": 4,
+      "previous_quantity": 4,
+      "new_quantity": 8,
+      "timestamp": "2026-03-20T00:18:47.182574"
+    },
+    {
+      "id": "hist-96dbd889",
+      "item_id": "item-06bb2a3e",
+      "item_name": "Cinnamon Powder",
+      "action": "add",
+      "quantity_change": 5,
+      "previous_quantity": 0,
+      "new_quantity": 5,
+      "timestamp": "2026-03-20T00:45:46.464808"
+    },
+    {
+      "id": "hist-6bf0c30a",
+      "item_id": "item-06bb2a3e",
+      "item_name": "Cinnamon Powder",
+      "action": "delete",
+      "quantity_change": -5,
+      "previous_quantity": 5,
+      "new_quantity": 0,
+      "timestamp": "2026-03-20T00:46:04.954867"
+    },
+    {
+      "id": "hist-9e738eac",
+      "item_id": "item-001",
+      "item_name": "Coffee Beans",
+      "action": "delete",
+      "quantity_change": -5,
+      "previous_quantity": 5,
+      "new_quantity": 0,
+      "timestamp": "2026-03-20T01:10:10.020296"
+    },
+    {
+      "id": "hist-a38fc8fa",
+      "item_id": "item-60030543",
+      "item_name": "Chef'S Best Choice Granulated Sugar",
+      "action": "delete",
+      "quantity_change": -6,
+      "previous_quantity": 6,
+      "new_quantity": 0,
+      "timestamp": "2026-03-20T01:11:08.590346"
+    },
+    {
+      "id": "hist-cce03905",
+      "item_id": "item-7886c370",
+      "item_name": "Tate Lyle Powdered Sugar",
+      "action": "delete",
+      "quantity_change": -4,
+      "previous_quantity": 4,
+      "new_quantity": 0,
+      "timestamp": "2026-03-20T01:11:16.906887"
+    },
+    {
+      "id": "hist-c9f519b9",
+      "item_id": "item-808605e6",
+      "item_name": "Paper Cups",
+      "action": "add",
+      "quantity_change": 10,
+      "previous_quantity": 0,
+      "new_quantity": 10,
+      "timestamp": "2026-03-20T01:23:39.211549"
+    },
+    {
+      "id": "hist-d32f4096",
+      "item_id": "item-808605e6",
+      "item_name": "Paper Cups",
+      "action": "delete",
+      "quantity_change": -10,
+      "previous_quantity": 10,
+      "new_quantity": 0,
+      "timestamp": "2026-03-20T01:24:06.551801"
+    },
+    {
+      "id": "hist-f975ebd7",
+      "item_id": "item-c4d9503d",
+      "item_name": "Paper Cups",
+      "action": "add",
+      "quantity_change": 10,
+      "previous_quantity": 0,
+      "new_quantity": 10,
+      "timestamp": "2026-03-20T01:26:43.561833"
+    },
+    {
+      "id": "hist-db0327a7",
+      "item_id": "item-c9f76a99",
+      "item_name": "Java Bean Co. - Single Origin",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 6,
+      "new_quantity": 9,
+      "timestamp": "2026-03-20T01:29:18.362853"
+    },
+    {
+      "id": "hist-f11d251b",
+      "item_id": "item-f52dc81f",
+      "item_name": "Java Bean Co. - Ground Coffee",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 4,
+      "new_quantity": 6,
+      "timestamp": "2026-03-20T01:29:18.389744"
+    },
+    {
+      "id": "hist-ce847385",
+      "item_id": "item-64f83fa7",
+      "item_name": "Nestle Milk Powder",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 2,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T01:29:18.408661"
+    },
+    {
+      "id": "hist-9feddc96",
+      "item_id": "item-b61d2218",
+      "item_name": "Carnation Milk Product",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 2,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T01:29:18.426014"
+    },
+    {
+      "id": "hist-e2dc3b18",
+      "item_id": "item-48890f6e",
+      "item_name": "Oatly! Barista Edition Oat-Milk",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 4,
+      "new_quantity": 6,
+      "timestamp": "2026-03-20T01:29:18.443242"
+    },
+    {
+      "id": "hist-bee51d5f",
+      "item_id": "item-d9bbbb86",
+      "item_name": "Golden Bee Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 2,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T01:29:18.480792"
+    },
+    {
+      "id": "hist-1ac65d25",
+      "item_id": "item-853a46a0",
+      "item_name": "Gold Cinnamon Powder",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 6,
+      "new_quantity": 7,
+      "timestamp": "2026-03-20T01:29:18.609258"
+    },
+    {
+      "id": "hist-54e778a5",
+      "item_id": "item-b473a5dd",
+      "item_name": "Mccormick Pure Vanilla Extract",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 2,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T01:29:19.712142"
+    },
+    {
+      "id": "hist-2879ceff",
+      "item_id": "item-0dd3725e",
+      "item_name": "Domino Brown Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 6,
+      "new_quantity": 9,
+      "timestamp": "2026-03-20T01:29:20.656568"
+    },
+    {
+      "id": "hist-ee07be64",
+      "item_id": "item-74c30a2e",
+      "item_name": "Chef'S Best Choice Granulated Sugar",
+      "action": "add",
+      "quantity_change": 3,
+      "previous_quantity": 0,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T01:29:21.349662"
+    },
+    {
+      "id": "hist-4f8f700d",
+      "item_id": "item-85aaf8f0",
+      "item_name": "Tate Lyle Powdered Sugar",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T01:29:21.576366"
+    },
+    {
+      "id": "hist-2d251dd3",
+      "item_id": "item-446ceced",
+      "item_name": "English Breakfast Tea",
+      "action": "update",
+      "quantity_change": 4,
+      "previous_quantity": 8,
+      "new_quantity": 12,
+      "timestamp": "2026-03-20T01:29:22.149464"
+    },
+    {
+      "id": "hist-010f1048",
+      "item_id": "item-c9f76a99",
+      "item_name": "Java Bean Co. - Single Origin",
+      "action": "update",
+      "quantity_change": -7,
+      "previous_quantity": 9,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T01:30:57.795469"
+    },
+    {
+      "id": "hist-3ffc9486",
+      "item_id": "item-03139b7f",
+      "item_name": "Java Bean Co. - Gourmet Kettle",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T01:30:57.822428"
+    },
+    {
+      "id": "hist-1903ae33",
+      "item_id": "item-64f83fa7",
+      "item_name": "Nestle Milk Powder",
+      "action": "update",
+      "quantity_change": -2,
+      "previous_quantity": 3,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T01:30:57.841760"
+    },
+    {
+      "id": "hist-0eba4626",
+      "item_id": "item-b61d2218",
+      "item_name": "Carnation Milk Product",
+      "action": "update",
+      "quantity_change": -2,
+      "previous_quantity": 3,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T01:30:57.859223"
+    },
+    {
+      "id": "hist-04c9b97e",
+      "item_id": "item-48890f6e",
+      "item_name": "Oatly! Barista Edition Oat-Milk",
+      "action": "update",
+      "quantity_change": -5,
+      "previous_quantity": 6,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T01:30:57.886313"
+    },
+    {
+      "id": "hist-1eaaf623",
+      "item_id": "item-d9bbbb86",
+      "item_name": "Golden Bee Honey",
+      "action": "update",
+      "quantity_change": -1,
+      "previous_quantity": 3,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T01:30:57.909284"
+    },
+    {
+      "id": "hist-f313682f",
+      "item_id": "item-0c1af4aa",
+      "item_name": "Bada Cinnamon Powder",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T01:30:57.942558"
+    },
+    {
+      "id": "hist-cd2b2d40",
+      "item_id": "item-b473a5dd",
+      "item_name": "Mccormick Pure Vanilla Extract",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 3,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T01:30:57.986096"
+    },
+    {
+      "id": "hist-4652c8ef",
+      "item_id": "item-0dd3725e",
+      "item_name": "Domino Brown Sugar",
+      "action": "update",
+      "quantity_change": -7,
+      "previous_quantity": 9,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T01:30:58.172880"
+    },
+    {
+      "id": "hist-aec5f454",
+      "item_id": "item-74c30a2e",
+      "item_name": "Chef'S Best Choice Granulated Sugar",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 3,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T01:30:58.226301"
+    },
+    {
+      "id": "hist-2750fd94",
+      "item_id": "item-85aaf8f0",
+      "item_name": "Tate Lyle Powdered Sugar",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 2,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T01:30:58.263183"
+    },
+    {
+      "id": "hist-f77a7eda",
+      "item_id": "item-446ceced",
+      "item_name": "English Breakfast Tea",
+      "action": "update",
+      "quantity_change": -8,
+      "previous_quantity": 12,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T01:30:59.160959"
+    },
+    {
+      "id": "hist-439f3074",
+      "item_id": "item-4ee67f9c",
+      "item_name": "palm oil",
+      "action": "add",
+      "quantity_change": 2,
+      "previous_quantity": 0,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T01:32:37.337524"
+    },
+    {
+      "id": "hist-e4512b59",
+      "item_id": "item-c4d9503d",
+      "item_name": "Paper Cups",
+      "action": "update",
+      "quantity_change": 10,
+      "previous_quantity": 10,
+      "new_quantity": 20,
+      "timestamp": "2026-03-20T11:22:15.674585"
+    },
+    {
+      "id": "hist-0462e203",
+      "item_id": "item-c9f76a99",
+      "item_name": "Java Bean Co. - Single Origin",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 2,
+      "new_quantity": 5,
+      "timestamp": "2026-03-20T11:24:20.023751"
+    },
+    {
+      "id": "hist-7bbbc600",
+      "item_id": "item-f52dc81f",
+      "item_name": "Java Bean Co. - Ground Coffee",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 6,
+      "new_quantity": 8,
+      "timestamp": "2026-03-20T11:24:20.044534"
+    },
+    {
+      "id": "hist-4d411b4c",
+      "item_id": "item-64f83fa7",
+      "item_name": "Nestle Milk Powder",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:24:20.062737"
+    },
+    {
+      "id": "hist-30fa5e8f",
+      "item_id": "item-15d2373c",
+      "item_name": "Oatly! The Original Oat-Milk",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 4,
+      "new_quantity": 6,
+      "timestamp": "2026-03-20T11:24:20.078942"
+    },
+    {
+      "id": "hist-9ca58b75",
+      "item_id": "item-48890f6e",
+      "item_name": "Oatly! Barista Edition Oat-Milk",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 1,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T11:24:20.095112"
+    },
+    {
+      "id": "hist-6313770b",
+      "item_id": "item-d9bbbb86",
+      "item_name": "Golden Bee Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 2,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T11:24:20.115786"
+    },
+    {
+      "id": "hist-f4c60c79",
+      "item_id": "item-853a46a0",
+      "item_name": "Gold Cinnamon Powder",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 7,
+      "new_quantity": 8,
+      "timestamp": "2026-03-20T11:24:20.152897"
+    },
+    {
+      "id": "hist-a7774b95",
+      "item_id": "item-b473a5dd",
+      "item_name": "Mccormick Pure Vanilla Extract",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 4,
+      "new_quantity": 5,
+      "timestamp": "2026-03-20T11:24:21.132072"
+    },
+    {
+      "id": "hist-ba6f0c7b",
+      "item_id": "item-0dd3725e",
+      "item_name": "Domino Brown Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 2,
+      "new_quantity": 5,
+      "timestamp": "2026-03-20T11:24:21.497894"
+    },
+    {
+      "id": "hist-b354224b",
+      "item_id": "item-74c30a2e",
+      "item_name": "Chef'S Best Choice Granulated Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 4,
+      "new_quantity": 7,
+      "timestamp": "2026-03-20T11:24:21.627933"
+    },
+    {
+      "id": "hist-15bb0ea6",
+      "item_id": "item-85aaf8f0",
+      "item_name": "Tate Lyle Powdered Sugar",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 4,
+      "new_quantity": 6,
+      "timestamp": "2026-03-20T11:24:21.809559"
+    },
+    {
+      "id": "hist-4562ba2f",
+      "item_id": "item-446ceced",
+      "item_name": "English Breakfast Tea",
+      "action": "update",
+      "quantity_change": 4,
+      "previous_quantity": 4,
+      "new_quantity": 8,
+      "timestamp": "2026-03-20T11:24:22.949318"
+    },
+    {
+      "id": "hist-a31a6bbc",
+      "item_id": "item-c4d9503d",
+      "item_name": "Paper Cups",
+      "action": "delete",
+      "quantity_change": -20,
+      "previous_quantity": 20,
+      "new_quantity": 0,
+      "timestamp": "2026-03-20T11:25:33.364601"
+    },
+    {
+      "id": "hist-00b79d86",
+      "item_id": "item-4ee67f9c",
+      "item_name": "palm oil",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-20T11:25:38.131274"
+    },
+    {
+      "id": "hist-8b847e48",
+      "item_id": "item-64f83fa7",
+      "item_name": "Nestle Milk Powder",
+      "action": "delete",
+      "quantity_change": -2,
+      "previous_quantity": 2,
+      "new_quantity": 0,
+      "timestamp": "2026-03-20T11:26:00.524771"
+    },
+    {
+      "id": "hist-09f14d92",
+      "item_id": "item-56691dd7",
+      "item_name": "Paper Cups",
+      "action": "add",
+      "quantity_change": 10,
+      "previous_quantity": 0,
+      "new_quantity": 10,
+      "timestamp": "2026-03-20T11:31:02.221097"
+    },
+    {
+      "id": "hist-314ca16e",
+      "item_id": "item-c9f76a99",
+      "item_name": "Java Bean Co. - Single Origin",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 5,
+      "new_quantity": 8,
+      "timestamp": "2026-03-20T11:32:50.573687"
+    },
+    {
+      "id": "hist-b8e3d2c7",
+      "item_id": "item-f52dc81f",
+      "item_name": "Java Bean Co. - Ground Coffee",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 8,
+      "new_quantity": 10,
+      "timestamp": "2026-03-20T11:32:50.639685"
+    },
+    {
+      "id": "hist-c3d01919",
+      "item_id": "item-c25732fc",
+      "item_name": "Nestle Milk Powder",
+      "action": "add",
+      "quantity_change": 1,
+      "previous_quantity": 0,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T11:32:50.805957"
+    },
+    {
+      "id": "hist-b20c079a",
+      "item_id": "item-15d2373c",
+      "item_name": "Oatly! The Original Oat-Milk",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 6,
+      "new_quantity": 8,
+      "timestamp": "2026-03-20T11:32:50.848901"
+    },
+    {
+      "id": "hist-79db7ce8",
+      "item_id": "item-48890f6e",
+      "item_name": "Oatly! Barista Edition Oat-Milk",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 3,
+      "new_quantity": 5,
+      "timestamp": "2026-03-20T11:32:51.324778"
+    },
+    {
+      "id": "hist-e2279227",
+      "item_id": "item-d9bbbb86",
+      "item_name": "Golden Bee Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 3,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T11:32:51.358731"
+    },
+    {
+      "id": "hist-fb7d4c62",
+      "item_id": "item-853a46a0",
+      "item_name": "Gold Cinnamon Powder",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 8,
+      "new_quantity": 9,
+      "timestamp": "2026-03-20T11:32:51.400213"
+    },
+    {
+      "id": "hist-5a148bb7",
+      "item_id": "item-b473a5dd",
+      "item_name": "Mccormick Pure Vanilla Extract",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 5,
+      "new_quantity": 6,
+      "timestamp": "2026-03-20T11:32:51.870035"
+    },
+    {
+      "id": "hist-2bdc507b",
+      "item_id": "item-0dd3725e",
+      "item_name": "Domino Brown Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 5,
+      "new_quantity": 8,
+      "timestamp": "2026-03-20T11:32:52.603612"
+    },
+    {
+      "id": "hist-f5483148",
+      "item_id": "item-74c30a2e",
+      "item_name": "Chef'S Best Choice Granulated Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 7,
+      "new_quantity": 10,
+      "timestamp": "2026-03-20T11:32:54.001414"
+    },
+    {
+      "id": "hist-a4742029",
+      "item_id": "item-85aaf8f0",
+      "item_name": "Tate Lyle Powdered Sugar",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 6,
+      "new_quantity": 8,
+      "timestamp": "2026-03-20T11:32:55.208206"
+    },
+    {
+      "id": "hist-6e4eddb4",
+      "item_id": "item-446ceced",
+      "item_name": "English Breakfast Tea",
+      "action": "update",
+      "quantity_change": 4,
+      "previous_quantity": 8,
+      "new_quantity": 12,
+      "timestamp": "2026-03-20T11:32:55.783479"
+    },
+    {
+      "id": "hist-c7364955",
+      "item_id": "item-c9f76a99",
+      "item_name": "Java Bean Co. - Single Origin",
+      "action": "update",
+      "quantity_change": -6,
+      "previous_quantity": 8,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:34:24.687720"
+    },
+    {
+      "id": "hist-dd01ca4a",
+      "item_id": "item-03139b7f",
+      "item_name": "Java Bean Co. - Gourmet Kettle",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T11:34:24.998821"
+    },
+    {
+      "id": "hist-2615357e",
+      "item_id": "item-c25732fc",
+      "item_name": "Nestle Milk Powder",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T11:34:25.049730"
+    },
+    {
+      "id": "hist-fada437e",
+      "item_id": "item-b61d2218",
+      "item_name": "Carnation Milk Product",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T11:34:25.194449"
+    },
+    {
+      "id": "hist-d845c77c",
+      "item_id": "item-48890f6e",
+      "item_name": "Oatly! Barista Edition Oat-Milk",
+      "action": "update",
+      "quantity_change": -4,
+      "previous_quantity": 5,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T11:34:25.210991"
+    },
+    {
+      "id": "hist-1e4fdfb7",
+      "item_id": "item-d9bbbb86",
+      "item_name": "Golden Bee Honey",
+      "action": "update",
+      "quantity_change": -2,
+      "previous_quantity": 4,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:34:25.229821"
+    },
+    {
+      "id": "hist-1ac9e296",
+      "item_id": "item-0c1af4aa",
+      "item_name": "Bada Cinnamon Powder",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 2,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:34:25.254770"
+    },
+    {
+      "id": "hist-eb423128",
+      "item_id": "item-b473a5dd",
+      "item_name": "Mccormick Pure Vanilla Extract",
+      "action": "update",
+      "quantity_change": -3,
+      "previous_quantity": 6,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T11:34:25.272674"
+    },
+    {
+      "id": "hist-b4c99144",
+      "item_id": "item-0dd3725e",
+      "item_name": "Domino Brown Sugar",
+      "action": "update",
+      "quantity_change": -6,
+      "previous_quantity": 8,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:34:25.295993"
+    },
+    {
+      "id": "hist-a330fade",
+      "item_id": "item-74c30a2e",
+      "item_name": "Chef'S Best Choice Granulated Sugar",
+      "action": "update",
+      "quantity_change": -6,
+      "previous_quantity": 10,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T11:34:25.313165"
+    },
+    {
+      "id": "hist-6e5f4512",
+      "item_id": "item-85aaf8f0",
+      "item_name": "Tate Lyle Powdered Sugar",
+      "action": "update",
+      "quantity_change": -6,
+      "previous_quantity": 8,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:34:25.335603"
+    },
+    {
+      "id": "hist-b0ecc459",
+      "item_id": "item-446ceced",
+      "item_name": "English Breakfast Tea",
+      "action": "update",
+      "quantity_change": -8,
+      "previous_quantity": 12,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T11:34:25.353824"
+    },
+    {
+      "id": "hist-ae249251",
+      "item_id": "item-4e10c15d",
+      "item_name": "Palm oil",
+      "action": "add",
+      "quantity_change": 5,
+      "previous_quantity": 0,
+      "new_quantity": 5,
+      "timestamp": "2026-03-20T11:36:01.158079"
+    },
+    {
+      "id": "hist-067391fe",
+      "item_id": "item-56691dd7",
+      "item_name": "Paper Cups",
+      "action": "delete",
+      "quantity_change": -10,
+      "previous_quantity": 10,
+      "new_quantity": 0,
+      "timestamp": "2026-03-20T11:43:51.261246"
+    },
+    {
+      "id": "hist-8b31afc7",
+      "item_id": "item-4e10c15d",
+      "item_name": "Palm oil",
+      "action": "delete",
+      "quantity_change": -5,
+      "previous_quantity": 5,
+      "new_quantity": 0,
+      "timestamp": "2026-03-20T11:43:56.567647"
+    },
+    {
+      "id": "hist-9f97c95d",
+      "item_id": "item-35b1f8a6",
+      "item_name": "Paper Cups",
+      "action": "add",
+      "quantity_change": 10,
+      "previous_quantity": 0,
+      "new_quantity": 10,
+      "timestamp": "2026-03-20T11:47:12.236879"
+    },
+    {
+      "id": "hist-018636a0",
+      "item_id": "item-c9f76a99",
+      "item_name": "Java Bean Co. - Single Origin",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 2,
+      "new_quantity": 5,
+      "timestamp": "2026-03-20T11:48:10.861575"
+    },
+    {
+      "id": "hist-686b4981",
+      "item_id": "item-f52dc81f",
+      "item_name": "Java Bean Co. - Ground Coffee",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 10,
+      "new_quantity": 12,
+      "timestamp": "2026-03-20T11:48:10.881250"
+    },
+    {
+      "id": "hist-39b87f23",
+      "item_id": "item-c25732fc",
+      "item_name": "Nestle Milk Powder",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:48:10.895275"
+    },
+    {
+      "id": "hist-96a0ebbe",
+      "item_id": "item-b61d2218",
+      "item_name": "Carnation Milk Product",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 1,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:48:10.916582"
+    },
+    {
+      "id": "hist-fff9cc10",
+      "item_id": "item-15d2373c",
+      "item_name": "Oatly! The Original Oat-Milk",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 8,
+      "new_quantity": 10,
+      "timestamp": "2026-03-20T11:48:10.936546"
+    },
+    {
+      "id": "hist-4877f7ab",
+      "item_id": "item-48890f6e",
+      "item_name": "Oatly! Barista Edition Oat-Milk",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 1,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T11:48:10.958291"
+    },
+    {
+      "id": "hist-b69b0a28",
+      "item_id": "item-d9bbbb86",
+      "item_name": "Golden Bee Honey",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 2,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T11:48:10.990872"
+    },
+    {
+      "id": "hist-6f924a32",
+      "item_id": "item-853a46a0",
+      "item_name": "Gold Cinnamon Powder",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 9,
+      "new_quantity": 10,
+      "timestamp": "2026-03-20T11:48:11.017668"
+    },
+    {
+      "id": "hist-af28a9cd",
+      "item_id": "item-b473a5dd",
+      "item_name": "Mccormick Pure Vanilla Extract",
+      "action": "update",
+      "quantity_change": 1,
+      "previous_quantity": 3,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T11:48:11.035788"
+    },
+    {
+      "id": "hist-247b4959",
+      "item_id": "item-0dd3725e",
+      "item_name": "Domino Brown Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 2,
+      "new_quantity": 5,
+      "timestamp": "2026-03-20T11:48:11.048022"
+    },
+    {
+      "id": "hist-b82c3364",
+      "item_id": "item-74c30a2e",
+      "item_name": "Chef'S Best Choice Granulated Sugar",
+      "action": "update",
+      "quantity_change": 3,
+      "previous_quantity": 4,
+      "new_quantity": 7,
+      "timestamp": "2026-03-20T11:48:11.062138"
+    },
+    {
+      "id": "hist-6fedc933",
+      "item_id": "item-85aaf8f0",
+      "item_name": "Tate Lyle Powdered Sugar",
+      "action": "update",
+      "quantity_change": 2,
+      "previous_quantity": 2,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T11:48:11.080243"
+    },
+    {
+      "id": "hist-07424cb0",
+      "item_id": "item-446ceced",
+      "item_name": "English Breakfast Tea",
+      "action": "update",
+      "quantity_change": 4,
+      "previous_quantity": 4,
+      "new_quantity": 8,
+      "timestamp": "2026-03-20T11:48:11.097140"
+    },
+    {
+      "id": "hist-d80fe943",
+      "item_id": "item-c9f76a99",
+      "item_name": "Java Bean Co. - Single Origin",
+      "action": "update",
+      "quantity_change": -3,
+      "previous_quantity": 5,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:49:02.174228"
+    },
+    {
+      "id": "hist-7413272f",
+      "item_id": "item-03139b7f",
+      "item_name": "Java Bean Co. - Gourmet Kettle",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 1,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T11:49:02.192324"
+    },
+    {
+      "id": "hist-ed9913c4",
+      "item_id": "item-c25732fc",
+      "item_name": "Nestle Milk Powder",
+      "action": "update",
+      "quantity_change": -1,
+      "previous_quantity": 2,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T11:49:02.212124"
+    },
+    {
+      "id": "hist-b577737f",
+      "item_id": "item-b61d2218",
+      "item_name": "Carnation Milk Product",
+      "action": "update",
+      "quantity_change": -1,
+      "previous_quantity": 2,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T11:49:02.234906"
+    },
+    {
+      "id": "hist-2126546b",
+      "item_id": "item-48890f6e",
+      "item_name": "Oatly! Barista Edition Oat-Milk",
+      "action": "update",
+      "quantity_change": -2,
+      "previous_quantity": 3,
+      "new_quantity": 1,
+      "timestamp": "2026-03-20T11:49:02.258046"
+    },
+    {
+      "id": "hist-c0415750",
+      "item_id": "item-d9bbbb86",
+      "item_name": "Golden Bee Honey",
+      "action": "update",
+      "quantity_change": -1,
+      "previous_quantity": 3,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:49:02.285338"
+    },
+    {
+      "id": "hist-b1269660",
+      "item_id": "item-0c1af4aa",
+      "item_name": "Bada Cinnamon Powder",
+      "action": "update",
+      "quantity_change": 0,
+      "previous_quantity": 2,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:49:02.331864"
+    },
+    {
+      "id": "hist-8e5237ea",
+      "item_id": "item-b473a5dd",
+      "item_name": "Mccormick Pure Vanilla Extract",
+      "action": "update",
+      "quantity_change": -1,
+      "previous_quantity": 4,
+      "new_quantity": 3,
+      "timestamp": "2026-03-20T11:49:02.371118"
+    },
+    {
+      "id": "hist-9bd211b2",
+      "item_id": "item-0dd3725e",
+      "item_name": "Domino Brown Sugar",
+      "action": "update",
+      "quantity_change": -3,
+      "previous_quantity": 5,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:49:02.399204"
+    },
+    {
+      "id": "hist-c7321a18",
+      "item_id": "item-74c30a2e",
+      "item_name": "Chef'S Best Choice Granulated Sugar",
+      "action": "update",
+      "quantity_change": -3,
+      "previous_quantity": 7,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T11:49:02.415252"
+    },
+    {
+      "id": "hist-a5cbffca",
+      "item_id": "item-85aaf8f0",
+      "item_name": "Tate Lyle Powdered Sugar",
+      "action": "update",
+      "quantity_change": -2,
+      "previous_quantity": 4,
+      "new_quantity": 2,
+      "timestamp": "2026-03-20T11:49:02.434478"
+    },
+    {
+      "id": "hist-eaf4695d",
+      "item_id": "item-446ceced",
+      "item_name": "English Breakfast Tea",
+      "action": "update",
+      "quantity_change": -4,
+      "previous_quantity": 8,
+      "new_quantity": 4,
+      "timestamp": "2026-03-20T11:49:02.468754"
+    },
+    {
+      "id": "hist-71e7ac6d",
+      "item_id": "item-b9572da4",
+      "item_name": "Kitkat",
+      "action": "add",
+      "quantity_change": 9,
+      "previous_quantity": 0,
+      "new_quantity": 9,
+      "timestamp": "2026-03-20T11:51:09.179955"
+    }
+  ]
+}
