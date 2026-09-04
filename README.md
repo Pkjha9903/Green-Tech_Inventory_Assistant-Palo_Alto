@@ -1,23 +1,6 @@
 # 🌿 Green-Tech Inventory Assistant
 
-🎥 Demo Video:
-👉 https://youtu.be/PLoh21rRUaU
-
 An **AI-powered inventory management system** built for small businesses such as cafés, NGOs. It enables efficient tracking of inventory, reduces wastage, and provides intelligent insights through automation and analytics.
-
----
-
-### 👤 Candidate Name:
-
-**Prateek Kumar Jha**
-
-### 📌 Scenario Chosen:
-
-**AI Inventory Enhancements**
-
-### ⏱️ Estimated Time Spent:
-
-**Approximately 5 hours**
 
 ---
 
@@ -50,50 +33,6 @@ pytest tests/ -v
 
 ---
 
-## 🤖 AI Disclosure
-
-### ● Did you use an AI assistant (Copilot, ChatGPT, etc.)?
-
-**Yes**
-
-### ● How did you verify the suggestions?
-
-* Manually validated all UI interactions and workflows
-* Tested backend APIs using FastAPI’s Swagger interface
-* Executed automated test cases using `pytest`
-* Cross-checked business logic to ensure correctness and usability
-
-### ● Give one example of a suggestion you rejected or changed:
-
-* Initially, the system relied only on LLMs (like Gemini) to parse inputs. However, this was not fully reliable because AI outputs can vary slightly each time.
-To fix this, I added **simple matching algorithms** alongside AI to make the results more consistent and predictable, while still keeping the flexibility of AI.
-
-* In image mode, AI predictions only suggested adding stock. But we realized stock can also run out or be replaced. For example, if an image originally showed five items, and later only two, we needed the system to recognize that. So we added logic to handle “replace” or reduce stock actions, making inventory updates more accurate and practical.
-
----
-
-## ⚖️ Tradeoffs & Prioritization
-
-### ● What did you cut to stay within the 4–6 hour limit?
-
-* Skipped integration with a production-grade database (e.g., PostgreSQL)
-* Limited advanced AI capabilities (kept NLP parsing lightweight and rule-based)
-* Deferred comprehensive end-to-end testing (e.g., Cypress)
-
-### ● What would you build next if you had more time?
-
-* Replace JSON storage with a scalable database (PostgreSQL or MongoDB)
-* Enhance AI assistant with contextual understanding and smarter recommendations
-* Implement full authentication and authorization (RBAC)
-* Add real-time updates using WebSockets
-* Improve analytics with predictive insights (demand forecasting)
-
-### ● Known limitations:
-
-* The system currently uses **JSON-based local storage**, which is not suitable for concurrent or large-scale environments
-* Limited AI capabilities (primarily rule-based parsing rather than advanced ML models)
-* Authentication is basic and not production-hardened
-* Lacks robust error handling for edge cases in high-frequency operations
 
 ---
 
@@ -104,6 +43,9 @@ To fix this, I added **simple matching algorithms** alongside AI to make the res
 * 📊 Analytics Dashboard – Visual insights with charts and KPIs
 * ⚠️ Smart Alerts – Detect low stock and anomalies
 * 🔄 History Tracking – Monitor inventory changes over time
+* Tested backend APIs using FastAPI’s Swagger interface
+* Executed automated test cases using `pytest`
+* The system currently uses **JSON-based local storage**
 
 ---
 
